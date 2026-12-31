@@ -613,6 +613,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1514-path-with-maximum-probability](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/BhatNishanthGanesh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
